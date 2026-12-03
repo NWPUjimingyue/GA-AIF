@@ -1,0 +1,21 @@
+\begin{table}[!t]
+\centering
+\caption{Training time and test time per frame}\label{tab:time}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Method & Training (s) & Test ($\mu$s per frame) \\
+\midrule
+XGBoost & 51 & 69.8 \\
+Random forest & 25 & 20.2 \\
+TCN & 55 & 25.1 \\
+InceptionTime & 310 & 167.8 \\
+PatchTST & 1245 & 917.8 \\
+TimesNet & 3179 & 2171.1 \\
+MLP & 49 & 1.7 \\
+AC-VAEGAN classifier & 51 & 1.7 \\
+Passive GA-AIF & 68 & 65.1 \\
+\bottomrule
+\end{tabular}
+\end{table}

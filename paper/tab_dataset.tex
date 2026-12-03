@@ -1,0 +1,34 @@
+\begin{table}[!t]
+\centering
+\caption{Simulated closed-loop dataset (episodes) and onset profiles of the threats}\label{tab:dataset}
+\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}llccccl@{}}
+\toprule
+Domain & Class & Train & Probe & Val. & Test & Onset profile \\
+\midrule
+None & Nominal & 48 & 24 & 12 & 24 & -- \\
+\midrule
+Physical & Wind & 48 & 24 & 12 & 24 & step with gusts \\
+ & Actuator & 48 & 24 & 12 & 24 & step \\
+ & IMU fault & 48 & 24 & 12 & 24 & 3-s ramp \\
+ & GNSS drift & 48 & 24 & 12 & 24 & linear ramp \\
+ & Low visibility & 48 & 24 & 12 & 24 & met obstacles \\
+\midrule
+Information & GNSS spoofing & 8 & 4 & 12 & 24 & linear pull \\
+ & GNSS jamming & 8 & 4 & 12 & 24 & step \\
+ & Link DoS & 8 & 4 & 12 & 24 & step \\
+\midrule
+Intelligence & Adversarial patch & 8 & 4 & 12 & 24 & met obstacles \\
+ & Backdoor trigger & 8 & 4 & 12 & 24 & met obstacles \\
+\midrule
+\multicolumn{2}{@{}l}{Scarce classes, five regimes} & 4 to 48 & 4 to 24 & 12 & 24 & \\
+\multicolumn{2}{@{}l}{Every class, beyond S5} & 96, 192 & 48, 96 & 12 & 24 & \\
+\multicolumn{2}{@{}l}{Masquerade set (seed 77)} & -- & -- & -- & 108 & \\
+\multicolumn{2}{@{}l}{Red team (seeds 91, 92)} & 8 & 4 & -- & -- & \\
+\midrule
+\multicolumn{2}{@{}l}{Simulation seed} & 11 & 22 & 33 & 44 & \\
+\multicolumn{2}{@{}l}{Extension seed} & 55 & 66 & -- & -- & \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,29 @@
+\begin{table}[!t]
+\centering
+\caption{Attribution and detection of scripted threats on the test set (percent, mean and standard deviation over five seeds; delay in seconds; FA: share of nominal flight time under a false alarm; cl.: classifier; $^{\dagger}$ episode accuracy differs from GA-AIF with the random probe, paired permutation test over episodes with Holm's correction, $p<0.05$)}\label{tab:main}
+\footnotesize
+\setlength{\tabcolsep}{0.7pt}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Method & Mech. F1 & Domain & Grade & Pres. F1 & Delay & FA \\
+\midrule
+XGBoost & 88.4\sd{1.3} & 96.2\sd{1.1} & 58.0\sd{4.4} & 90.0\sd{0.2} & 0.55\sd{0.04} & 6.1\sd{1.0} \\
+RF & 87.8\sd{2.3} & 95.8\sd{1.5} & 61.0\sd{5.1} & 86.9\sd{0.3} & 0.64\sd{0.06} & 7.9\sd{1.8} \\
+TCN & 87.2\sd{1.0} & 95.2\sd{1.4} & 51.8\sd{2.6} & 83.6\sd{1.1} & 0.71\sd{0.09} & 12.4\sd{1.3} \\
+InceptionTime & 88.4\sd{1.6} & 95.8\sd{1.3} & 52.4\sd{3.7} & 83.7\sd{0.7} & 0.78\sd{0.13} & 14.5\sd{2.0} \\
+PatchTST & 86.2\sd{2.5} & 93.6\sd{2.6} & 42.1\sd{1.0} & 86.5\sd{0.5} & 0.41\sd{0.07} & 8.8\sd{2.0} \\
+TimesNet$^{\dagger}$ & 89.7\sd{1.2} & 97.7\sd{1.0} & 54.5\sd{4.1} & 84.3\sd{0.8} & 0.84\sd{0.06} & 13.9\sd{2.4} \\
+\addlinespace[3pt]
+MLP$^{\dagger}$ & 89.9\sd{1.7} & 98.3\sd{0.9} & 54.3\sd{2.6} & 86.1\sd{0.6} & 0.52\sd{0.04} & 12.3\sd{2.5} \\
+AC-VAEGAN cl.$^{\dagger}$ & 90.4\sd{0.9} & 99.1\sd{0.2} & 54.0\sd{3.3} & 86.6\sd{0.6} & 0.59\sd{0.06} & 11.5\sd{2.1} \\
+\addlinespace[3pt]
+EDL$^{\dagger}$ & 90.0\sd{1.5} & 99.5\sd{0.3} & 55.2\sd{2.4} & 80.0\sd{0.7} & 0.22\sd{0.03} & 36.8\sd{3.2} \\
+TMC & 89.3\sd{1.8} & 96.5\sd{2.5} & 61.5\sd{3.0} & 75.8\sd{0.5} & 0.20\sd{0.02} & 48.7\sd{2.7} \\
+EK-NN & 87.8\sd{1.7} & 95.1\sd{1.5} & 59.4\sd{2.5} & 84.3\sd{0.1} & 0.48\sd{0.07} & 10.4\sd{1.0} \\
+\addlinespace[3pt]
+Passive GA-AIF & 87.9\sd{2.6} & 97.2\sd{2.8} & 52.6\sd{3.5} & 82.8\sd{0.8} & 0.94\sd{0.06} & 17.4\sd{3.4} \\
+GA-AIF, sine & 88.2\sd{1.5} & 96.9\sd{1.4} & 53.3\sd{3.3} & 82.9\sd{0.9} & 1.12\sd{0.18} & 14.4\sd{3.9} \\
+GA-AIF, random & 87.1\sd{1.6} & 96.3\sd{2.3} & 52.0\sd{2.9} & 82.4\sd{0.9} & 1.27\sd{0.19} & 12.9\sd{4.2} \\
+\bottomrule
+\end{tabular}
+\end{table}

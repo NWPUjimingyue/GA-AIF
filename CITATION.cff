@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript below."
+title: "GA-AIF: active inference against generative masquerade attacks on UAV navigation"
+authors:
+  - family-names: Ji
+    given-names: Mingyue
+  - family-names: Lin
+    given-names: Lin
+  - family-names: Zhang
+    given-names: Xiaoxuan
+  - family-names: Pan
+    given-names: Quan
+license: MIT
+preferred-citation:
+  type: article
+  title: "Active Inference against Generative Masquerade Attacks on UAV Navigation"
+  authors:
+    - family-names: Ji
+      given-names: Mingyue
+    - family-names: Lin
+      given-names: Lin
+    - family-names: Zhang
+      given-names: Xiaoxuan
+    - family-names: Pan
+      given-names: Quan
+  journal: "IEEE Transactions on Cybernetics"
+  year: 2026
+  notes: "Submitted"

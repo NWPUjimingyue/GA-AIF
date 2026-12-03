@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+figures/preview/*
+!figures/preview/.gitkeep
+# generated data: only the small linear-model results behind Fig. 4 are tracked
+results/*
+!results/rev/
+results/rev/*
+!results/rev/theory.pkl
+!results/rev/theory3.pkl
+!results/rev/theory3x.pkl
+!results/rev/error.pkl
+!results/rev/design.pkl
+!results/rev/offset.pkl

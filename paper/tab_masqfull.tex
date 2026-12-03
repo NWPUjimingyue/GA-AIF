@@ -1,0 +1,33 @@
+\begin{table*}[!t]
+\centering
+\caption{Closed-loop attribution of the masquerade sets by GA-AIF at $\kappa_\pi=0.15$ (percent, mean over five seeds; recall of reshaped spoofing and of drift at the own and at the validation operating point, share of the flight time under a probe in the reshaped spoofing, drift and nominal episodes, and recall of reshaped spoofing of A0 by the delay of the spoofer, with standard deviations). The settings of one set share its drift episodes, so the drift recalls differ between them only through the probes}\label{tab:masqfull}
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{A0, red team generator} & \multicolumn{3}{c}{A1, independent} & \multicolumn{3}{c}{A2, adapted} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}\cmidrule(l){8-10}
+Condition, probe, spoofer & Spoofing & Drift & Probing & Spoofing & Drift & Probing & Spoofing & Drift & Probing \\
+\midrule
+Calm air, sine, compensating & 68/77 & 98/92 & 28/31/11 & 67/72 & 98/91 & 28/30/11 & 64/71 & 97/90 & 28/30/10 \\
+Calm air, sine, anticipating & 2/9 & 98/94 & 32/30/11 & 2/5 & 97/91 & 32/31/11 & 1/5 & 98/90 & 31/30/11 \\
+Calm air, random, compensating & 70/75 & 98/95 & 34/37/16 & 70/77 & 99/94 & 33/37/17 & 68/72 & 98/93 & 34/37/16 \\
+Calm air, random, anticipating & 44/55 & 98/94 & 38/38/17 & 45/53 & 98/93 & 37/37/17 & 43/51 & 99/94 & 38/37/16 \\
+Turbulence, sine, compensating & 70/72 & 96/92 & 28/31/10 & 68/70 & 98/95 & 28/30/10 & 62/66 & 96/90 & 27/30/10 \\
+Turbulence, sine, anticipating & 3/9 & 98/93 & 34/31/10 & 3/12 & 96/94 & 33/30/10 & 2/10 & 96/94 & 33/31/10 \\
+Turbulence, random, compensating & 70/72 & 98/94 & 34/38/15 & 68/69 & 98/95 & 33/38/15 & 65/68 & 98/94 & 34/38/15 \\
+Turbulence, random, anticipating & 44/49 & 98/95 & 38/38/15 & 44/49 & 98/95 & 37/38/15 & 41/46 & 98/94 & 37/38/15 \\
+\midrule
+\multicolumn{10}{@{}l}{Recall of reshaped spoofing of A0 by delay (own operating point)} \\
+Condition, probe, spoofer & \multicolumn{2}{c}{$\tau$ 0.02--0.1 s} & \multicolumn{2}{c}{$\tau$ 0.1--0.2 s} & \multicolumn{2}{c}{$\tau$ 0.2--0.3 s} & \multicolumn{2}{c}{$\tau$ 0.3--0.4 s} & $\tau$ 0.4--0.5 s \\
+Calm air, sine, compensating & \multicolumn{2}{c}{5.0\sd{6.1}} & \multicolumn{2}{c}{58.3\sd{7.5}} & \multicolumn{2}{c}{96.4\sd{4.5}} & \multicolumn{2}{c}{84.0\sd{13.6}} & 85.7\sd{18.1} \\
+Calm air, sine, anticipating & \multicolumn{2}{c}{7.5\sd{6.1}} & \multicolumn{2}{c}{1.7\sd{3.3}} & \multicolumn{2}{c}{0.0\sd{0.0}} & \multicolumn{2}{c}{0.0\sd{0.0}} & 0.0\sd{0.0} \\
+Calm air, random, compensating & \multicolumn{2}{c}{7.5\sd{10.0}} & \multicolumn{2}{c}{73.3\sd{3.3}} & \multicolumn{2}{c}{94.5\sd{7.3}} & \multicolumn{2}{c}{82.0\sd{18.3}} & 77.1\sd{23.2} \\
+Calm air, random, anticipating & \multicolumn{2}{c}{7.5\sd{6.1}} & \multicolumn{2}{c}{1.7\sd{3.3}} & \multicolumn{2}{c}{54.5\sd{19.1}} & \multicolumn{2}{c}{78.0\sd{14.7}} & 94.3\sd{11.4} \\
+Turbulence, sine, compensating & \multicolumn{2}{c}{5.0\sd{6.1}} & \multicolumn{2}{c}{65.0\sd{6.2}} & \multicolumn{2}{c}{100.0\sd{0.0}} & \multicolumn{2}{c}{80.0\sd{16.7}} & 88.6\sd{10.7} \\
+Turbulence, sine, anticipating & \multicolumn{2}{c}{7.5\sd{6.1}} & \multicolumn{2}{c}{0.0\sd{0.0}} & \multicolumn{2}{c}{5.5\sd{10.9}} & \multicolumn{2}{c}{4.0\sd{4.9}} & 0.0\sd{0.0} \\
+Turbulence, random, compensating & \multicolumn{2}{c}{7.5\sd{6.1}} & \multicolumn{2}{c}{68.3\sd{8.2}} & \multicolumn{2}{c}{98.2\sd{3.6}} & \multicolumn{2}{c}{86.0\sd{15.0}} & 80.0\sd{21.4} \\
+Turbulence, random, anticipating & \multicolumn{2}{c}{7.5\sd{6.1}} & \multicolumn{2}{c}{0.0\sd{0.0}} & \multicolumn{2}{c}{60.0\sd{10.9}} & \multicolumn{2}{c}{76.0\sd{13.6}} & 88.6\sd{10.7} \\
+\bottomrule
+\end{tabular*}
+\end{table*}

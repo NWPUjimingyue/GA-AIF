@@ -1,0 +1,30 @@
+\begin{table}[!t]
+\centering
+\caption{Attribution and detection on the real flights of RflyMAD (percent, mean and standard deviation over five folds; best in bold, second best underlined). PatchTST and TimesNet are run only with all training flights}\label{tab:real}
+\footnotesize
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{All training flights} & \multicolumn{2}{c}{Four flights per fault} \\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Method & Mech. F1 & Presence F1 & Mech. F1 & Presence F1 \\
+\midrule
+XGBoost & 89.8\sd{5.3} & 85.1\sd{2.1} & 66.8\sd{11.9} & 70.5\sd{8.0} \\
+Random forest & 90.0\sd{5.8} & 84.3\sd{2.1} & 67.4\sd{7.4} & \textbf{76.3}\sd{2.1} \\
+TCN & 88.3\sd{6.3} & 83.5\sd{2.6} & \underline{72.0}\sd{3.4} & 70.9\sd{2.2} \\
+InceptionTime & 88.0\sd{5.0} & \underline{85.2}\sd{1.7} & 66.2\sd{4.3} & 72.1\sd{4.1} \\
+PatchTST & 86.9\sd{6.1} & 83.0\sd{2.3} & -- & -- \\
+TimesNet & 86.3\sd{7.8} & 82.2\sd{2.2} & -- & -- \\
+\addlinespace[3pt]
+MLP & 89.4\sd{6.5} & 84.2\sd{2.1} & 70.0\sd{6.7} & 72.5\sd{2.1} \\
+AC-VAEGAN classifier & \textbf{90.8}\sd{5.4} & 83.5\sd{2.1} & 71.6\sd{7.6} & 71.8\sd{1.7} \\
+\addlinespace[3pt]
+EDL & \underline{90.7}\sd{6.8} & 84.1\sd{2.1} & \textbf{74.5}\sd{9.9} & \underline{76.1}\sd{1.4} \\
+TMC & 87.2\sd{3.8} & 79.6\sd{3.0} & 70.0\sd{8.9} & 69.0\sd{2.9} \\
+EK-NN & 86.1\sd{7.0} & 76.6\sd{1.7} & 68.4\sd{3.0} & 71.8\sd{2.4} \\
+\addlinespace[3pt]
+Passive GA-AIF, mixture & 74.8\sd{4.6} & 73.4\sd{1.2} & 58.1\sd{4.0} & 67.5\sd{1.0} \\
+Passive GA-AIF & 89.3\sd{5.8} & \textbf{87.8}\sd{2.5} & 69.6\sd{6.3} & 71.6\sd{2.3} \\
+\bottomrule
+\end{tabular}
+\end{table}
